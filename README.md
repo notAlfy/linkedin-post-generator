@@ -82,3 +82,7 @@ All three posts passed the quality check on the first attempt. The full outputs 
 
 - The model can make factual mistakes, so check any factual claims before publishing a post.
 - Posts differ slightly each time the notebook is run.
+
+## Demo video
+
+[Watch the demo](https://youtu.be/ph2G5jLwdOg)
